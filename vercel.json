@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "build": [
+    {"src":"f.py", "use": "@vercel/python"}
+    ],
+  "routes": [
+    {"src": "/(.*)", "dest": "f.py"}
+    ]
+}
